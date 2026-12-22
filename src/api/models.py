@@ -1,8 +1,6 @@
-class FakeVisionModel:
-    def predict(self, image_bytes: bytes) -> float:
-        # Mock temporário 
-        return 0.72  # "probabilidade de deepfake"
-
 class FakeNLPModel:
+    version = "mock-nlp-0"
+    is_mock = True
+
     def classify(self, text: str) -> float:
-        return 0.34  # "probabilidade de fraude textual"
+        return 0.34  # "probability of textual fraud"
